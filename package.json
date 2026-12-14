@@ -1,0 +1,58 @@
+{
+  "name": "@boodskap/ui",
+  "version": "0.1.0",
+  "description": "Boodskap's design system and its library of live blocks. React 19.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boodskap/boodskap-ui.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./theme.css": "./src/theme.css",
+    "./tokens": "./src/tokens.ts"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./theme.css": "./dist/theme.css",
+      "./tokens": {
+        "types": "./dist/tokens.d.ts",
+        "default": "./dist/tokens.js"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "theme": "UPDATE_THEME=1 vitest run src/tokens.test.ts",
+    "prepack": "node build.mjs"
+  },
+  "peerDependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@boodskap/pmtiles": "^0.1.0",
+    "qrcode-generator": "^2.0.4"
+  }
+}

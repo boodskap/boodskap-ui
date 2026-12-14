@@ -1,0 +1,174 @@
+/* Written from tokens.ts by `pnpm --filter @boodskap/ui theme`. Do not edit by hand. */
+
+/* Light is the default. Dark follows the device, unless data-theme says otherwise. */
+:root,
+[data-theme="light"] {
+  --background: #ffffff;
+  --foreground: #0e121a;
+  --card: #f6f7f9;
+  --card-foreground: #0e121a;
+  --muted: #eceef2;
+  --muted-foreground: #525c70;
+  --border: #d9dde5;
+  --input: #7f889b;
+  --ring: #0b7566;
+  --primary: #0b7566;
+  --primary-foreground: #ffffff;
+  --secondary: #e6e9ef;
+  --secondary-foreground: #0e121a;
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --link: #0a6b5e;
+  --success: #0a6b3d;
+  --warning: #8a4b00;
+  --danger: #b42318;
+  --mark-plate: #131314;
+  --google-blue: #4285f4;
+  --google-red: #ea4335;
+  --google-yellow: #fbbc05;
+  --google-green: #34a853;
+  --microsoft-red: #f25022;
+  --microsoft-green: #7fba00;
+  --microsoft-blue: #00a4ef;
+  --microsoft-yellow: #ffb900;
+  --ui-on-dark: none;
+  --ui-on-light: block;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --background: #07090d;
+    --foreground: #eef1f7;
+    --card: #0e121a;
+    --card-foreground: #eef1f7;
+    --muted: #171c27;
+    --muted-foreground: #9aa3b8;
+    --border: #1d2330;
+    --input: #626d87;
+    --ring: #2ee6c5;
+    --primary: #2ee6c5;
+    --primary-foreground: #04211c;
+    --secondary: #1d2330;
+    --secondary-foreground: #eef1f7;
+    --destructive: #ff6b61;
+    --destructive-foreground: #2a0503;
+    --link: #2ee6c5;
+    --success: #4ade80;
+    --warning: #ffb547;
+    --danger: #ff8078;
+    --mark-plate: #131314;
+    --google-blue: #4285f4;
+    --google-red: #ea4335;
+    --google-yellow: #fbbc05;
+    --google-green: #34a853;
+    --microsoft-red: #f25022;
+    --microsoft-green: #7fba00;
+    --microsoft-blue: #00a4ef;
+    --microsoft-yellow: #ffb900;
+    --ui-on-dark: block;
+    --ui-on-light: none;
+    color-scheme: dark;
+  }
+}
+[data-theme="dark"] {
+  --background: #07090d;
+  --foreground: #eef1f7;
+  --card: #0e121a;
+  --card-foreground: #eef1f7;
+  --muted: #171c27;
+  --muted-foreground: #9aa3b8;
+  --border: #1d2330;
+  --input: #626d87;
+  --ring: #2ee6c5;
+  --primary: #2ee6c5;
+  --primary-foreground: #04211c;
+  --secondary: #1d2330;
+  --secondary-foreground: #eef1f7;
+  --destructive: #ff6b61;
+  --destructive-foreground: #2a0503;
+  --link: #2ee6c5;
+  --success: #4ade80;
+  --warning: #ffb547;
+  --danger: #ff8078;
+  --mark-plate: #131314;
+  --google-blue: #4285f4;
+  --google-red: #ea4335;
+  --google-yellow: #fbbc05;
+  --google-green: #34a853;
+  --microsoft-red: #f25022;
+  --microsoft-green: #7fba00;
+  --microsoft-blue: #00a4ef;
+  --microsoft-yellow: #ffb900;
+  --ui-on-dark: block;
+  --ui-on-light: none;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-link: var(--link);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-mark-plate: var(--mark-plate);
+  --color-google-blue: var(--google-blue);
+  --color-google-red: var(--google-red);
+  --color-google-yellow: var(--google-yellow);
+  --color-google-green: var(--google-green);
+  --color-microsoft-red: var(--microsoft-red);
+  --color-microsoft-green: var(--microsoft-green);
+  --color-microsoft-blue: var(--microsoft-blue);
+  --color-microsoft-yellow: var(--microsoft-yellow);
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --spacing: 0.25rem;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Shown on one theme only, such as the two versions of the logo. */
+.ui-on-dark { display: var(--ui-on-dark); }
+.ui-on-light { display: var(--ui-on-light); }
+
+/* Live values: a new point slides in from the right by one step. */
+@keyframes ui-slide-in { from { transform: translateX(var(--ui-step, 0px)); } to { transform: none; } }
+.ui-slide-in { animation: ui-slide-in 400ms cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes ui-rise { from { opacity: 0; transform: translateY(0.5rem); } to { opacity: 1; transform: none; } }
+.ui-rise { animation: ui-rise 200ms ease-out; }
+
+/* The parts of a plant (spec 070): a pipe that flows, a fan that spins, an alarm light that flashes. */
+@keyframes ui-flow { from { stroke-dashoffset: 18; } to { stroke-dashoffset: 0; } }
+.ui-flow { animation: ui-flow 600ms linear infinite; }
+.ui-flow-back { animation: ui-flow 600ms linear infinite reverse; }
+@keyframes ui-spin { to { transform: rotate(360deg); } }
+.ui-spin { transform-box: fill-box; transform-origin: center; animation: ui-spin 2s linear infinite; }
+@keyframes ui-flash { 50% { opacity: 0.35; } }
+.ui-flash { animation: ui-flash 1200ms ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-slide-in, .ui-rise, .ui-flow, .ui-flow-back, .ui-spin, .ui-flash { animation: none; }
+}
